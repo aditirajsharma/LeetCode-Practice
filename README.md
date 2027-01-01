@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/1922-count-good-numbers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/1922-count-good-numbers) |
 ## Memoization
 |  |
 | ------- |
