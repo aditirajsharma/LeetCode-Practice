@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0283-move-zeroes) |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 ## Two Pointers
 |  |
 | ------- |
@@ -15,18 +16,33 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0050-powx-n) |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/aditirajsharma/LeetCode-Practice/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
